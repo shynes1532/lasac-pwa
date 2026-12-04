@@ -1,10 +1,10 @@
 // ============================================================
 // JAC MOTORS — Grupo LASAC
-// Lista JIÀNTÓU S.A. Noviembre 2026 — precios en PESOS (ARS).
+// Lista JIÀNTÓU S.A. Diciembre 2026 — precios en PESOS (ARS).
 // precio = CONTADO / BNA (lista + flete + inscripción + Gs.Adm/IIBB).
 // precioFinanciado = columna FINANCIADO de la lista.
-// Ushuaia: sumar $500.000 de flete si la unidad se solicita desde Río Grande.
-// Chery Tiggo 4 y JACX200 Diésel no figuran en la lista de noviembre: quedan en null ("Consultar").
+// Ushuaia va con la misma lista que Río Grande (desde diciembre 2026 la empresa absorbe el flete).
+// Chery Tiggo 4 y JACX200 Diésel no figuran en la lista de diciembre: quedan en null ("Consultar").
 // Imágenes en  public/images/jac/<modelo>.png  (un archivo por modelo base:
 //   js2, js4, js6, js8, ev30x, t8, t9, jacx200).
 // Color de marca alineado con gruppolasac.com.
@@ -13,18 +13,18 @@
 const catalogo = [
   // --- SUV ---
   { id: 13, categoria: 'suv', modelo: 'tiggo4', nombre: 'Chery Tiggo 4 Pro Luxury', precio: null, precioFinanciado: null },
-  { id: 1, categoria: 'suv', modelo: 'js2', nombre: 'JS2 Intelligent MT', precio: 24500000, precioFinanciado: 26000000, caja: 'Manual' },
-  { id: 2, categoria: 'suv', modelo: 'js2', nombre: 'JS2 Intelligent CVT', precio: 25500000, precioFinanciado: 27000000, caja: 'CVT' },
-  { id: 4, categoria: 'suv', modelo: 'js4', nombre: 'JS4 1.5 CVT Flagship', precio: 30000000, precioFinanciado: 31500000, motor: '1.5', caja: 'CVT' },
+  { id: 1, categoria: 'suv', modelo: 'js2', nombre: 'JS2 Intelligent MT', precio: 24500000, precioFinanciado: 25500000, caja: 'Manual' },
+  { id: 2, categoria: 'suv', modelo: 'js2', nombre: 'JS2 Intelligent CVT', precio: 25500000, precioFinanciado: 26500000, caja: 'CVT' },
+  { id: 4, categoria: 'suv', modelo: 'js4', nombre: 'JS4 1.5 CVT Flagship', precio: 29500000, precioFinanciado: 30500000, motor: '1.5', caja: 'CVT' },
   { id: 5, categoria: 'suv', modelo: 'js6', nombre: 'JS6 PHEV Híbrida', precio: 44000000, precioFinanciado: 45000000, motor: 'PHEV', caja: 'Automática' },
-  { id: 6, categoria: 'suv', modelo: 'js8', nombre: 'JS8 1.5 TGDI + 7 DCT', precio: 38500000, precioFinanciado: 39500000, motor: '1.5 TGDI', caja: '7 DCT' },
-  { id: 7, categoria: 'suv', modelo: 'ev30x', nombre: 'EV30X (EV3) Luxury', precio: 39500000, precioFinanciado: 39500000, motor: 'Eléctrico', caja: 'Automática' },
+  { id: 6, categoria: 'suv', modelo: 'js8', nombre: 'JS8 1.5 TGDI + 7 DCT', precio: 36500000, precioFinanciado: 37500000, motor: '1.5 TGDI', caja: '7 DCT' },
+  { id: 7, categoria: 'suv', modelo: 'ev30x', nombre: 'EV30X (EV3) Luxury', precio: 38500000, precioFinanciado: 39500000, motor: 'Eléctrico', caja: 'Automática' },
   // --- Pickups ---
-  { id: 8, categoria: 'pickups', modelo: 't8', nombre: 'T8 4X4 MT Intelligent', precio: 36000000, precioFinanciado: 38000000, caja: 'Manual' },
-  { id: 9, categoria: 'pickups', modelo: 't9', nombre: 'T9 4X4 Automatic Luxury', precio: 45000000, precioFinanciado: 47000000, caja: 'Automática' },
+  { id: 8, categoria: 'pickups', modelo: 't8', nombre: 'T8 4X4 MT Intelligent', precio: 36500000, precioFinanciado: 37500000, caja: 'Manual' },
+  { id: 9, categoria: 'pickups', modelo: 't9', nombre: 'T9 4X4 Automatic Luxury', precio: 50000000, precioFinanciado: 51000000, caja: 'Automática' },
   // --- Comerciales ---
-  { id: 10, categoria: 'comerciales', modelo: 'jacx200', nombre: 'JACX200 2.0 MT Lux CS Nafta', precio: 30000000, precioFinanciado: 31000000, motor: '2.0 Nafta', caja: 'Manual' },
-  { id: 11, categoria: 'comerciales', modelo: 'jacx200', nombre: 'JACX200 2.0 MT Lux CD Nafta', precio: 31000000, precioFinanciado: 32000000, motor: '2.0 Nafta', caja: 'Manual' },
+  { id: 10, categoria: 'comerciales', modelo: 'jacx200', nombre: 'JACX200 2.0 MT Lux CS Nafta', precio: 32000000, precioFinanciado: 33000000, motor: '2.0 Nafta', caja: 'Manual' },
+  { id: 11, categoria: 'comerciales', modelo: 'jacx200', nombre: 'JACX200 2.0 MT Lux CD Nafta', precio: 33000000, precioFinanciado: 34000000, motor: '2.0 Nafta', caja: 'Manual' },
   { id: 12, categoria: 'comerciales', modelo: 'jacx200', nombre: 'JACX200 2.0 MT Lux CS Diésel', precio: null, precioFinanciado: null, motor: '2.0 Diésel', caja: 'Manual' },
 ];
 
@@ -53,7 +53,7 @@ const jac = {
   heroModelo: 'js4', // modelo destacado en el hero de inicio (tiene imagen)
   imgExt: 'webp',
   moneda: 'ARS',
-  notaCatalogo: 'Lista JIÀNTÓU Noviembre 2026 · Precio contado/BNA (incluye flete, inscripción y gastos). Ushuaia: +$500.000 de flete si la unidad viene de Río Grande.',
+  notaCatalogo: 'Lista JIÀNTÓU Diciembre 2026 · Precio contado/BNA (incluye flete, inscripción y gastos). Mismo precio en Ushuaia y Río Grande. Sujeto a confirmación.',
   // Color oficial de la marca (misma paleta que gruppolasac.com).
   tema: {
     primary: '#2E7CC9', primaryDark: '#1D5A99',

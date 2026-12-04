@@ -1,19 +1,20 @@
 // ============================================================
 // FORTHING (Dongfeng Forthing) — Grupo LASAC
 // Lineup real: T5 EVO, T5 HEV, Friday, U-Tour.
-// ⚠️ FALTA lista de precios -> precio: null (la UI muestra "Consultar").
+// Lista JIANTOU S.A. vigencia 02/12/2026, dólar $1.640. precio = PRECIO FINAL en pesos
+// (vehículo + flete + patentamiento + gastos administrativos).
 //    Imágenes en  public/images/forthing/<modelo>.png|jpg|webp
 //    (friday todavía sin foto limpia -> muestra fallback con color de marca).
 //    Color de marca tentativo: ajustar al oficial Forthing.
 // ============================================================
 
-// TODO: cargar precios reales (definir también la moneda: ARS o USD).
 const catalogo = [
-  { id: 1, categoria: 'suv', modelo: 't5evo', nombre: 'Forthing T5 EVO', precio: null, motor: 'Nafta Turbo', ext: 'jpg' },
-  { id: 2, categoria: 'suv', modelo: 't5hev', nombre: 'Forthing T5 HEV', precio: null, motor: 'Híbrido' },
-  { id: 3, categoria: 'suv', modelo: 't5mt', nombre: 'Forthing T5 MT', precio: null, motor: 'Nafta MT', ext: 'jpg' },
-  { id: 4, categoria: 'suv', modelo: 'friday', nombre: 'Forthing Friday', precio: null, motor: 'REEV (Eléctrico)' },
-  { id: 5, categoria: 'monovolumen', modelo: 'utour', nombre: 'Forthing U-Tour', precio: null },
+  { id: 1, categoria: 'suv', modelo: 't5evo', nombre: 'Forthing T5 EVO', precio: 49000000, motor: 'Nafta Turbo', ext: 'jpg' },
+  { id: 2, categoria: 'suv', modelo: 't5hev', nombre: 'Forthing T5 HEV', precio: 52600000, motor: 'Híbrido' },
+  { id: 3, categoria: 'suv', modelo: 't5mt', nombre: 'Forthing T5 MT', precio: 32700000, motor: 'Nafta MT', ext: 'jpg' },
+  { id: 4, categoria: 'suv', modelo: 'friday', nombre: 'Forthing Friday', precio: 53000000, motor: 'REEV (Eléctrico)' },
+  { id: 5, categoria: 'monovolumen', modelo: 'utour', nombre: 'Forthing U-Tour', precio: 54800000 },
+  { id: 6, categoria: 'monovolumen', modelo: 'utour', nombre: 'Forthing U-Tour HEV', precio: 56700000, motor: 'Híbrido' },
 ];
 
 const stockOportunidad = [];
@@ -39,7 +40,8 @@ const forthing = {
   oficial: true,
   imagenesPath: '/images/forthing/',
   imgExt: 'png',
-  // moneda: definir cuando lleguen los precios ('ARS' o 'USD'). Default ARS.
+  moneda: 'ARS',
+  notaCatalogo: 'Lista Diciembre 2026 (vigencia 02/12, dólar $1.640) · Precio final en pesos (incluye flete, patentamiento y gastos). Sujeto a cambio sin previo aviso.',
   // Color oficial de la marca (misma paleta que gruppolasac.com).
   tema: {
     primary: '#3FA79E', primaryDark: '#2B7D76',
