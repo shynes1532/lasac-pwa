@@ -1,97 +1,88 @@
 // ============================================================
 // FIAT — Concesionario Oficial (Grupo LASAC)
-// Plan de Ahorro actualizado a la Nueva Lista de Precios Plan LASAC — Noviembre 2026.
+// Plan de Ahorro actualizado a la Nueva Lista de Precios Plan LASAC — Diciembre 2026.
 // ============================================================
 
-// ---------- PLAN DE AHORRO (FIAT Plan) — Noviembre 2026 ----------
+// ---------- PLAN DE AHORRO (FIAT Plan) — Diciembre 2026 ----------
 // Valores sin IVA. Cuota = Total Cliente (incluye sellado TDF).
 const planesDetalle = [
   {
     id: 'mobi-80-20', modelo: 'mobi', nombre: 'MOBI TREKKING 1.0', codigo: 'MB1',
-    plan: '80/20', condicion: 'M80', tipo: 'CUOTA VARIABLE', valorMovil: 25157025, suscripcion: 259987,
+    plan: '80/20', condicion: 'M80', tipo: 'CUOTA VARIABLE', valorMovil: 26066116, suscripcion: 259987,
     cuotas: [
-      { rango: 'Cuotas 2 a 11', valor: 284982 }, { rango: 'Cuota 12', valor: 303598 },
-      { rango: 'Cuotas 13 a 18', valor: 308941 }, { rango: 'Cuota 19', valor: 332900 },
-      { rango: 'Cuotas 20 a 24', valor: 282166 }, { rango: 'Cuotas 25 a 72', valor: 297140 },
-      { rango: 'Cuotas 73 a 84', valor: 282166 },
+      { rango: 'Cuotas 2 a 11', valor: 295279 }, { rango: 'Cuota 12', valor: 314568 },
+      { rango: 'Cuotas 13 a 18', valor: 320104 }, { rango: 'Cuota 19', valor: 344929 },
+      { rango: 'Cuotas 20 a 24', valor: 292363 }, { rango: 'Cuotas 25 a 72', valor: 307878 },
+      { rango: 'Cuotas 73 a 84', valor: 292363 },
     ],
     adjudicacion: 'Cuotas 4 y 6 + 20% (AE)', diferimientos: 'Cuotas 1 a 12: 20% / Cuotas 13 a 18: 10%', subite: true
   },
   {
     id: 'argo-70-30', modelo: 'argo', nombre: 'ARGO DRIVE 1.3L MT', codigo: 'AR2',
-    plan: '70/30', condicion: 'B70', tipo: 'SIN DIFERIMIENTOS', valorMovil: 29760331, suscripcion: 336393,
+    plan: '70/30', condicion: 'B70', tipo: 'SIN DIFERIMIENTOS', valorMovil: 31876033, suscripcion: 336393,
     cuotas: [
-      { rango: 'Cuotas 2 a 11', valor: 384850 }, { rango: 'Cuota 12', valor: 406873 },
-      { rango: 'Cuota 13', valor: 384850 }, { rango: 'Cuotas 14 a 84', valor: 294826 },
+      { rango: 'Cuotas 2 a 11', valor: 412210 }, { rango: 'Cuota 12', valor: 435798 },
+      { rango: 'Cuota 13', valor: 412210 }, { rango: 'Cuotas 14 a 84', valor: 315785 },
     ],
     adjudicacion: 'Cuotas 4, 6 y 12 + 30% (AE)', diferimientos: 'SIN DIFERIMIENTOS', subite: true
   },
   {
     id: 'fiorino-70-30', modelo: 'fiorino', nombre: 'FIORINO ENDURANCE 1.3L', codigo: 'FO1',
-    plan: '70/30', condicion: 'B70', tipo: 'SIN DIFERIMIENTOS', valorMovil: 32171946, suscripcion: 332096,
+    plan: '70/30', condicion: 'B70', tipo: 'SIN DIFERIMIENTOS', valorMovil: 34425339, suscripcion: 332096,
     cuotas: [
-      { rango: 'Cuotas 2 a 11', valor: 416037 }, { rango: 'Cuota 12', valor: 439844 },
-      { rango: 'Cuota 13', valor: 416037 }, { rango: 'Cuotas 14 a 84', valor: 318717 },
+      { rango: 'Cuotas 2 a 11', valor: 445177 }, { rango: 'Cuota 12', valor: 470652 },
+      { rango: 'Cuota 13', valor: 445177 }, { rango: 'Cuotas 14 a 84', valor: 341040 },
     ],
     adjudicacion: 'Cuotas 4, 6 y 12 + 30% (AE)', diferimientos: 'SIN DIFERIMIENTOS', subite: true
   },
   {
     id: 'cronos-90-10', modelo: 'cronos', nombre: 'CRONOS DRIVE 1.3L MT5 PACK PLUS', codigo: 'NC1',
-    plan: '90/10', condicion: 'B91', tipo: 'CUOTA VARIABLE', valorMovil: 33413223, suscripcion: 388475,
+    plan: '90/10', condicion: 'B91', tipo: 'CUOTA VARIABLE', valorMovil: 35719008, suscripcion: 388475,
     cuotas: [
-      { rango: 'Cuotas 2 a 11', valor: 448000 }, { rango: 'Cuota 12', valor: 472726 },
-      { rango: 'Cuota 13', valor: 483800 }, { rango: 'Cuotas 14 a 18', valor: 382725 },
-      { rango: 'Cuota 19', valor: 418524 }, { rango: 'Cuotas 20 a 24', valor: 418524 },
-      { rango: 'Cuotas 25 a 72', valor: 440899 }, { rango: 'Cuotas 73 a 84', valor: 418524 },
+      { rango: 'Cuotas 2 a 11', valor: 478915 }, { rango: 'Cuota 12', valor: 505347 },
+      { rango: 'Cuota 13', valor: 517185 }, { rango: 'Cuotas 14 a 18', valor: 409136 },
+      { rango: 'Cuota 19', valor: 447406 }, { rango: 'Cuotas 20 a 24', valor: 447406 },
+      { rango: 'Cuotas 25 a 72', valor: 471325 }, { rango: 'Cuotas 73 a 84', valor: 447406 },
     ],
     adjudicacion: 'Cuotas 3, 6, 9 y 12 + 15% (AE + 5%)', diferimientos: 'Cuotas 1 a 12: 20% / Cuotas 13 a 18: 10%', subite: true
   },
   {
-    id: 'pulse-70-30', modelo: 'pulse', nombre: 'PULSE DRIVE 1.3L MT', codigo: 'FP3',
-    plan: '70/30', condicion: 'B70', tipo: 'SIN DIFERIMIENTOS', valorMovil: 37388430, suscripcion: 422617,
-    cuotas: [
-      { rango: 'Cuotas 2 a 11', valor: 483495 }, { rango: 'Cuota 12', valor: 511162 },
-      { rango: 'Cuota 13', valor: 483495 }, { rango: 'Cuotas 14 a 84', valor: 370395 },
-    ],
-    adjudicacion: 'Cuotas 4, 6 y 12 + 30% (AE)', diferimientos: 'SIN DIFERIMIENTOS', subite: true
-  },
-  {
     id: 'strada-70-30', modelo: 'strada', nombre: 'STRADA FREEDOM CD', codigo: 'FS1',
-    plan: '70/30', condicion: 'B70', tipo: 'SIN DIFERIMIENTOS', valorMovil: 41248869, suscripcion: 425793,
+    plan: '70/30', condicion: 'B70', tipo: 'SIN DIFERIMIENTOS', valorMovil: 44180995, suscripcion: 425793,
     cuotas: [
-      { rango: 'Cuotas 2 a 11', valor: 533416 }, { rango: 'Cuota 12', valor: 563940 },
-      { rango: 'Cuota 13', valor: 533416 }, { rango: 'Cuotas 14 a 84', valor: 408639 },
+      { rango: 'Cuotas 2 a 11', valor: 571334 }, { rango: 'Cuota 12', valor: 604028 },
+      { rango: 'Cuota 13', valor: 571334 }, { rango: 'Cuotas 14 a 84', valor: 437686 },
     ],
     adjudicacion: 'Cuotas 6 y 12 + 30% (AE)', diferimientos: 'SIN DIFERIMIENTOS', subite: true
   },
   {
     id: 'fastback-70-30', modelo: 'fastback', nombre: 'FASTBACK TURBO 270 AT6', codigo: 'FT3',
-    plan: '70/30', condicion: 'B71', tipo: 'CUOTA VARIABLE', valorMovil: 46181818, suscripcion: 469811,
+    plan: '70/30', condicion: 'B71', tipo: 'CUOTA VARIABLE', valorMovil: 49462810, suscripcion: 469811,
     cuotas: [
-      { rango: 'Cuotas 2 a 11', valor: 558723 }, { rango: 'Cuota 12', valor: 592898 },
-      { rango: 'Cuota 13', valor: 597208 }, { rango: 'Cuotas 14 a 18', valor: 457508 },
-      { rango: 'Cuotas 19 a 42', valor: 476750 }, { rango: 'Cuotas 43 a 84', valor: 457508 },
+      { rango: 'Cuotas 2 a 11', valor: 598417 }, { rango: 'Cuota 12', valor: 635020 },
+      { rango: 'Cuota 13', valor: 639636 }, { rango: 'Cuotas 14 a 18', valor: 490012 },
+      { rango: 'Cuotas 19 a 42', valor: 510621 }, { rango: 'Cuotas 43 a 84', valor: 490012 },
     ],
     adjudicacion: 'Cuotas 4, 6 y 12 + 30% (AE)', diferimientos: 'Cuotas 1 a 12: 10%', subite: true
   },
   {
     id: 'toro-70-30', modelo: 'toro', nombre: 'TORO FREEDOM T270 AT6 4X2', codigo: 'NT3',
-    plan: '70/30', condicion: 'B71', tipo: 'CUOTA VARIABLE', valorMovil: 51954751, suscripcion: 482675,
+    plan: '70/30', condicion: 'B71', tipo: 'CUOTA VARIABLE', valorMovil: 55592760, suscripcion: 482675,
     cuotas: [
-      { rango: 'Cuotas 2 a 11', valor: 628566 }, { rango: 'Cuota 12', valor: 667013 },
-      { rango: 'Cuota 13', valor: 671862 }, { rango: 'Cuotas 14 a 18', valor: 514698 },
-      { rango: 'Cuotas 19 a 42', valor: 536346 }, { rango: 'Cuotas 43 a 84', valor: 514698 },
+      { rango: 'Cuotas 2 a 11', valor: 672580 }, { rango: 'Cuota 12', valor: 713719 },
+      { rango: 'Cuota 13', valor: 718907 }, { rango: 'Cuotas 14 a 18', valor: 550739 },
+      { rango: 'Cuotas 19 a 42', valor: 573903 }, { rango: 'Cuotas 43 a 84', valor: 550739 },
     ],
     adjudicacion: 'Cuotas 4, 6 y 12 + 30% (AE)', diferimientos: 'Cuotas 1 a 12: 10%', subite: true
   },
   {
     id: 'titano-70-30', modelo: 'titano', nombre: 'TITANO FREEDOM MT', codigo: 'DT1',
-    plan: '70/30', condicion: 'B76', tipo: 'CUOTA VARIABLE', valorMovil: 60959276, suscripcion: 503404,
+    plan: '70/30', condicion: 'B76', tipo: 'CUOTA VARIABLE', valorMovil: 65230769, suscripcion: 503404,
     cuotas: [
-      { rango: 'Cuotas 2 a 11', valor: 625239 }, { rango: 'Cuota 12', valor: 670349 },
-      { rango: 'Cuotas 13 a 18', valor: 676038 }, { rango: 'Cuota 19', valor: 726838 },
-      { rango: 'Cuotas 20 a 24', valor: 603903 }, { rango: 'Cuotas 25 a 72', valor: 635653 },
-      { rango: 'Cuotas 73 a 84', valor: 603903 },
+      { rango: 'Cuotas 2 a 11', valor: 669051 }, { rango: 'Cuota 12', valor: 717321 },
+      { rango: 'Cuotas 13 a 18', valor: 723410 }, { rango: 'Cuota 19', valor: 777769 },
+      { rango: 'Cuotas 20 a 24', valor: 646219 }, { rango: 'Cuotas 25 a 72', valor: 680194 },
+      { rango: 'Cuotas 73 a 84', valor: 646219 },
     ],
     adjudicacion: 'Cuotas 2, 4 y 6 + 20% (resto de AE se prorratea)', diferimientos: 'Cuotas 1 a 12: 20% / Cuotas 13 a 18: 10%', subite: true
   },

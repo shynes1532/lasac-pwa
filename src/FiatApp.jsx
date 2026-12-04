@@ -32,182 +32,164 @@ const nombreModelo = {
 };
 
 // ========== DATOS PLAN DE AHORRO — NOVIEMBRE 2026 (FIAT Plan Comercial) ==========
-// Fuente: Nueva Lista de Precios Plan LASAC — Noviembre 2026 (valores verificados por fórmula).
+// Fuente: Nueva Lista de Precios Plan LASAC — Diciembre 2026 (valores verificados por fórmula).
 //   totalCliente = Total Cliente (cuota + sellado TDF)    -> valor impreso en la lista
 //   cuotas       = Cuota s/IVA (sin sellado)              -> totalCliente − sellado por cuota,
 //                  solo en el rango prorrateado (C2-C13, o C2-C19 en Mobi/Titano).
 const planesDetalle = [
   {
     id: 'mobi-80-20', modelo: 'mobi', nombre: 'MOBI TREKKING 1.0', codigo: 'MB1',
-    plan: '80/20', condicion: 'M80', tipo: 'CON DIFERIMIENTOS', valorMovil: 25157025, precioLista: 25157025, suscripcion: 259987,
-    derechoAdjudicacion: 456600,
+    plan: '80/20', condicion: 'M80', tipo: 'CON DIFERIMIENTOS', valorMovil: 26066116, precioLista: 26066116, suscripcion: 259987,
+    derechoAdjudicacion: 473100,
     cuotas: [
-      { rango: 'C1', valor: 259987 }, { rango: 'C2 a C11', valor: 284982 },
-      { rango: 'C12', valor: 303598 }, { rango: 'C13 a C18', valor: 308941 },
-      { rango: 'C19', valor: 332900 }, { rango: 'C20 a C24', valor: 282166 },
-      { rango: 'C25 a C72', valor: 297140 }, { rango: 'C73 a C84', valor: 282166 },
+      { rango: 'C1', valor: 259987 }, { rango: 'C2 a C11', valor: 295279 },
+      { rango: 'C12', valor: 314568 }, { rango: 'C13 a C18', valor: 320104 },
+      { rango: 'C19', valor: 344929 }, { rango: 'C20 a C24', valor: 292363 },
+      { rango: 'C25 a C72', valor: 307878 }, { rango: 'C73 a C84', valor: 292363 },
     ],
-    selladoTDF: 376722, selladoCuotas: 'C2-C19', selladoPorCuota: 20929,
-    alicuota: 239591, gastosAdm: 23959, seguroVida: 18616, derSusc: 50733,
+    selladoTDF: 390348, selladoCuotas: 'C2-C19', selladoPorCuota: 21686,
+    alicuota: 248249, gastosAdm: 24825, seguroVida: 19289, derSusc: 52567,
     totalCliente: [
-      { rango: 'C1', valor: 259987 }, { rango: 'C2 a C11', valor: 305911 },
-      { rango: 'C12', valor: 324527 }, { rango: 'C13 a C18', valor: 329870 },
-      { rango: 'C19', valor: 353829 }, { rango: 'C20 a C24', valor: 282166 },
-      { rango: 'C25 a C72', valor: 297140 }, { rango: 'C73 a C84', valor: 282166 },
+      { rango: 'C1', valor: 259987 }, { rango: 'C2 a C11', valor: 316965 },
+      { rango: 'C12', valor: 336254 }, { rango: 'C13 a C18', valor: 341790 },
+      { rango: 'C19', valor: 366615 }, { rango: 'C20 a C24', valor: 292363 },
+      { rango: 'C25 a C72', valor: 307878 }, { rango: 'C73 a C84', valor: 292363 },
     ],
     adjudicacion: 'Cuotas 4 y 6 + 20% (AE)', diferimientos: 'C1-12: 20% / C13-18: 10% (recupero C25-72)', subite: true
   },
   {
     id: 'argo-70-30', modelo: 'argo', nombre: 'ARGO DRIVE 1.3L MT', codigo: 'AR2',
-    plan: '70/30', condicion: 'B70', tipo: 'SIN DIFERIMIENTOS', valorMovil: 29760331, precioLista: 29760331, suscripcion: 336393,
-    derechoAdjudicacion: 540150,
+    plan: '70/30', condicion: 'B70', tipo: 'SIN DIFERIMIENTOS', valorMovil: 31876033, precioLista: 31876033, suscripcion: 336393,
+    derechoAdjudicacion: 578550,
     cuotas: [
-      { rango: 'C1', valor: 336393 }, { rango: 'C2 a C11', valor: 384850 },
-      { rango: 'C12', valor: 406873 }, { rango: 'C13', valor: 384850 },
-      { rango: 'C14 a C84', valor: 294826 },
+      { rango: 'C1', valor: 336393 }, { rango: 'C2 a C11', valor: 412210 },
+      { rango: 'C12', valor: 435798 }, { rango: 'C13', valor: 412210 },
+      { rango: 'C14 a C84', valor: 315785 },
     ],
-    selladoTDF: 445668, selladoCuotas: 'C2-C13', selladoPorCuota: 37139,
-    alicuota: 248003, gastosAdm: 24800, seguroVida: 22023, derSusc: 90025,
+    selladoTDF: 477348, selladoCuotas: 'C2-C13', selladoPorCuota: 39779,
+    alicuota: 265634, gastosAdm: 26563, seguroVida: 23588, derSusc: 96425,
     totalCliente: [
-      { rango: 'C1', valor: 336393 }, { rango: 'C2 a C11', valor: 421989 },
-      { rango: 'C12', valor: 444012 }, { rango: 'C13', valor: 421989 },
-      { rango: 'C14 a C84', valor: 294826 },
+      { rango: 'C1', valor: 336393 }, { rango: 'C2 a C11', valor: 451989 },
+      { rango: 'C12', valor: 475577 }, { rango: 'C13', valor: 451989 },
+      { rango: 'C14 a C84', valor: 315785 },
     ],
     adjudicacion: 'Cuotas 4, 6 y 12 + 30% (AE)', diferimientos: 'SIN DIFERIMIENTOS', subite: true
   },
   {
     id: 'cronos-90-10', modelo: 'cronos', nombre: 'CRONOS DRIVE 1.3L MT5 PACK PLUS', codigo: 'NC1',
-    plan: '90/10', condicion: 'B91', tipo: 'CON DIFERIMIENTOS', valorMovil: 33413223, precioLista: 33413223, suscripcion: 388475,
-    derechoAdjudicacion: 606450,
+    plan: '90/10', condicion: 'B91', tipo: 'CON DIFERIMIENTOS', valorMovil: 35719008, precioLista: 35719008, suscripcion: 388475,
+    derechoAdjudicacion: 648300,
     cuotas: [
-      { rango: 'C1', valor: 388475 }, { rango: 'C2 a C11', valor: 448000 },
-      { rango: 'C12', valor: 472726 }, { rango: 'C13', valor: 483800 },
-      { rango: 'C14 a C18', valor: 382725 }, { rango: 'C19', valor: 418524 },
-      { rango: 'C20 a C24', valor: 418524 }, { rango: 'C25 a C72', valor: 440899 },
-      { rango: 'C73 a C84', valor: 418524 },
+      { rango: 'C1', valor: 388475 }, { rango: 'C2 a C11', valor: 478915 },
+      { rango: 'C12', valor: 505347 }, { rango: 'C13', valor: 517185 },
+      { rango: 'C14 a C18', valor: 409136 }, { rango: 'C19', valor: 447406 },
+      { rango: 'C20 a C24', valor: 447406 }, { rango: 'C25 a C72', valor: 471325 },
+      { rango: 'C73 a C84', valor: 447406 },
     ],
-    selladoTDF: 500364, selladoCuotas: 'C2-C13', selladoPorCuota: 41697,
-    alicuota: 357999, gastosAdm: 35800, seguroVida: 24726, derSusc: 101075,
+    selladoTDF: 534900, selladoCuotas: 'C2-C13', selladoPorCuota: 44575,
+    alicuota: 382704, gastosAdm: 38270, seguroVida: 26432, derSusc: 108050,
     totalCliente: [
-      { rango: 'C1', valor: 388475 }, { rango: 'C2 a C11', valor: 489697 },
-      { rango: 'C12', valor: 514423 }, { rango: 'C13', valor: 525497 },
-      { rango: 'C14 a C18', valor: 382725 }, { rango: 'C19', valor: 418524 },
-      { rango: 'C20 a C24', valor: 418524 }, { rango: 'C25 a C72', valor: 440899 },
-      { rango: 'C73 a C84', valor: 418524 },
+      { rango: 'C1', valor: 388475 }, { rango: 'C2 a C11', valor: 523490 },
+      { rango: 'C12', valor: 549922 }, { rango: 'C13', valor: 561760 },
+      { rango: 'C14 a C18', valor: 409136 }, { rango: 'C19', valor: 447406 },
+      { rango: 'C20 a C24', valor: 447406 }, { rango: 'C25 a C72', valor: 471325 },
+      { rango: 'C73 a C84', valor: 447406 },
     ],
     adjudicacion: 'Cuotas 3, 6, 9 y 12 + 15% (AE + 5%)', diferimientos: 'C1-12: 20% / C13-18: 10% (recupero C25-72)', subite: true
   },
   {
-    id: 'pulse-70-30', modelo: 'pulse', nombre: 'PULSE DRIVE 1.3L MT', codigo: 'FP3',
-    plan: '70/30', condicion: 'B70', tipo: 'SIN DIFERIMIENTOS', valorMovil: 37388430, precioLista: 37388430, suscripcion: 422617,
-    derechoAdjudicacion: 678600,
-    cuotas: [
-      { rango: 'C1', valor: 422617 }, { rango: 'C2 a C11', valor: 483495 },
-      { rango: 'C12', valor: 511162 }, { rango: 'C13', valor: 483495 },
-      { rango: 'C14 a C84', valor: 370395 },
-    ],
-    selladoTDF: 559896, selladoCuotas: 'C2-C13', selladoPorCuota: 46658,
-    alicuota: 311570, gastosAdm: 31157, seguroVida: 27667, derSusc: 113100,
-    totalCliente: [
-      { rango: 'C1', valor: 422617 }, { rango: 'C2 a C11', valor: 530153 },
-      { rango: 'C12', valor: 557820 }, { rango: 'C13', valor: 530153 },
-      { rango: 'C14 a C84', valor: 370395 },
-    ],
-    adjudicacion: 'Cuotas 4, 6 y 12 + 30% (AE)', diferimientos: 'SIN DIFERIMIENTOS', subite: true
-  },
-  {
     id: 'fastback-70-30', modelo: 'fastback', nombre: 'FASTBACK TURBO 270 AT6', codigo: 'FT3',
-    plan: '70/30', condicion: 'B71', tipo: 'CON DIFERIMIENTOS', valorMovil: 46181818, precioLista: 46181818, suscripcion: 469811,
-    derechoAdjudicacion: 838200,
+    plan: '70/30', condicion: 'B71', tipo: 'CON DIFERIMIENTOS', valorMovil: 49462810, precioLista: 49462810, suscripcion: 469811,
+    derechoAdjudicacion: 897750,
     cuotas: [
-      { rango: 'C1', valor: 469811 }, { rango: 'C2 a C11', valor: 558723 },
-      { rango: 'C12', valor: 592898 }, { rango: 'C13', valor: 597208 },
-      { rango: 'C14 a C18', valor: 457508 }, { rango: 'C19 a C42', valor: 476750 },
-      { rango: 'C43 a C84', valor: 457508 },
+      { rango: 'C1', valor: 469811 }, { rango: 'C2 a C11', valor: 598417 },
+      { rango: 'C12', valor: 635020 }, { rango: 'C13', valor: 639636 },
+      { rango: 'C14 a C18', valor: 490012 }, { rango: 'C19 a C42', valor: 510621 },
+      { rango: 'C43 a C84', valor: 490012 },
     ],
-    selladoTDF: 691572, selladoCuotas: 'C2-C13', selladoPorCuota: 57631,
-    alicuota: 384848, gastosAdm: 38485, seguroVida: 34175, derSusc: 139700,
+    selladoTDF: 740712, selladoCuotas: 'C2-C13', selladoPorCuota: 61726,
+    alicuota: 412190, gastosAdm: 41219, seguroVida: 36602, derSusc: 149625,
     totalCliente: [
-      { rango: 'C1', valor: 469811 }, { rango: 'C2 a C11', valor: 616354 },
-      { rango: 'C12', valor: 650529 }, { rango: 'C13', valor: 654839 },
-      { rango: 'C14 a C18', valor: 457508 }, { rango: 'C19 a C42', valor: 476750 },
-      { rango: 'C43 a C84', valor: 457508 },
+      { rango: 'C1', valor: 469811 }, { rango: 'C2 a C11', valor: 660143 },
+      { rango: 'C12', valor: 696746 }, { rango: 'C13', valor: 701362 },
+      { rango: 'C14 a C18', valor: 490012 }, { rango: 'C19 a C42', valor: 510621 },
+      { rango: 'C43 a C84', valor: 490012 },
     ],
     adjudicacion: 'Cuotas 4, 6 y 12 + 30% (AE)', diferimientos: 'C1-12: 10% (recupero C19-42)', subite: true
   },
   {
     id: 'fiorino-70-30', modelo: 'fiorino', nombre: 'FIORINO ENDURANCE 1.3L', codigo: 'FO1',
-    plan: '70/30', condicion: 'B70', tipo: 'SIN DIFERIMIENTOS', valorMovil: 32171946, precioLista: 32171946, suscripcion: 332096,
-    derechoAdjudicacion: 583921,
+    plan: '70/30', condicion: 'B70', tipo: 'SIN DIFERIMIENTOS', valorMovil: 34425339, precioLista: 34425339, suscripcion: 332096,
+    derechoAdjudicacion: 624820,
     cuotas: [
-      { rango: 'C1', valor: 332096 }, { rango: 'C2 a C11', valor: 416037 },
-      { rango: 'C12', valor: 439844 }, { rango: 'C13', valor: 416037 },
-      { rango: 'C14 a C84', valor: 318717 },
+      { rango: 'C1', valor: 332096 }, { rango: 'C2 a C11', valor: 445177 },
+      { rango: 'C12', valor: 470652 }, { rango: 'C13', valor: 445177 },
+      { rango: 'C14 a C84', valor: 341040 },
     ],
-    selladoTDF: 439968, selladoCuotas: 'C2-C13', selladoPorCuota: 36664,
-    alicuota: 268100, gastosAdm: 26810, seguroVida: 23807, derSusc: 97320,
+    selladoTDF: 470784, selladoCuotas: 'C2-C13', selladoPorCuota: 39232,
+    alicuota: 286878, gastosAdm: 28688, seguroVida: 25475, derSusc: 104137,
     totalCliente: [
-      { rango: 'C1', valor: 332096 }, { rango: 'C2 a C11', valor: 452701 },
-      { rango: 'C12', valor: 476508 }, { rango: 'C13', valor: 452701 },
-      { rango: 'C14 a C84', valor: 318717 },
+      { rango: 'C1', valor: 332096 }, { rango: 'C2 a C11', valor: 484409 },
+      { rango: 'C12', valor: 509884 }, { rango: 'C13', valor: 484409 },
+      { rango: 'C14 a C84', valor: 341040 },
     ],
     adjudicacion: 'Cuotas 4, 6 y 12 + 30% (AE)', diferimientos: 'SIN DIFERIMIENTOS', subite: true
   },
   {
     id: 'strada-70-30', modelo: 'strada', nombre: 'STRADA FREEDOM CD', codigo: 'FS1',
-    plan: '70/30', condicion: 'B70', tipo: 'SIN DIFERIMIENTOS', valorMovil: 41248869, precioLista: 41248869, suscripcion: 425793,
-    derechoAdjudicacion: 748667,
+    plan: '70/30', condicion: 'B70', tipo: 'SIN DIFERIMIENTOS', valorMovil: 44180995, precioLista: 44180995, suscripcion: 425793,
+    derechoAdjudicacion: 801885,
     cuotas: [
-      { rango: 'C1', valor: 425793 }, { rango: 'C2 a C11', valor: 533416 },
-      { rango: 'C12', valor: 563940 }, { rango: 'C13', valor: 533416 },
-      { rango: 'C14 a C84', valor: 408639 },
+      { rango: 'C1', valor: 425793 }, { rango: 'C2 a C11', valor: 571334 },
+      { rango: 'C12', valor: 604028 }, { rango: 'C13', valor: 571334 },
+      { rango: 'C14 a C84', valor: 437686 },
     ],
-    selladoTDF: 564108, selladoCuotas: 'C2-C13', selladoPorCuota: 47009,
-    alicuota: 343741, gastosAdm: 34374, seguroVida: 30524, derSusc: 124778,
+    selladoTDF: 604200, selladoCuotas: 'C2-C13', selladoPorCuota: 50350,
+    alicuota: 368175, gastosAdm: 36817, seguroVida: 32694, derSusc: 133648,
     totalCliente: [
-      { rango: 'C1', valor: 425793 }, { rango: 'C2 a C11', valor: 580425 },
-      { rango: 'C12', valor: 610949 }, { rango: 'C13', valor: 580425 },
-      { rango: 'C14 a C84', valor: 408639 },
+      { rango: 'C1', valor: 425793 }, { rango: 'C2 a C11', valor: 621684 },
+      { rango: 'C12', valor: 654378 }, { rango: 'C13', valor: 621684 },
+      { rango: 'C14 a C84', valor: 437686 },
     ],
     adjudicacion: 'Cuotas 6 y 12 + 30% (AE)', diferimientos: 'SIN DIFERIMIENTOS', subite: true
   },
   {
     id: 'toro-70-30', modelo: 'toro', nombre: 'TORO FREEDOM T270 AT6 4X2', codigo: 'NT3',
-    plan: '70/30', condicion: 'B71', tipo: 'CON DIFERIMIENTOS', valorMovil: 51954751, precioLista: 51954751, suscripcion: 482675,
-    derechoAdjudicacion: 942979,
+    plan: '70/30', condicion: 'B71', tipo: 'CON DIFERIMIENTOS', valorMovil: 55592760, precioLista: 55592760, suscripcion: 482675,
+    derechoAdjudicacion: 1009009,
     cuotas: [
-      { rango: 'C1', valor: 482675 }, { rango: 'C2 a C11', valor: 628566 },
-      { rango: 'C12', valor: 667013 }, { rango: 'C13', valor: 671862 },
-      { rango: 'C14 a C18', valor: 514698 }, { rango: 'C19 a C42', valor: 536346 },
-      { rango: 'C43 a C84', valor: 514698 },
+      { rango: 'C1', valor: 482675 }, { rango: 'C2 a C11', valor: 672580 },
+      { rango: 'C12', valor: 713719 }, { rango: 'C13', valor: 718907 },
+      { rango: 'C14 a C18', valor: 550739 }, { rango: 'C19 a C42', valor: 573903 },
+      { rango: 'C43 a C84', valor: 550739 },
     ],
-    selladoTDF: 710508, selladoCuotas: 'C2-C13', selladoPorCuota: 59209,
-    alicuota: 432956, gastosAdm: 43296, seguroVida: 38447, derSusc: 157163,
+    selladoTDF: 760260, selladoCuotas: 'C2-C13', selladoPorCuota: 63355,
+    alicuota: 463273, gastosAdm: 46327, seguroVida: 41139, derSusc: 168168,
     totalCliente: [
-      { rango: 'C1', valor: 482675 }, { rango: 'C2 a C11', valor: 687775 },
-      { rango: 'C12', valor: 726222 }, { rango: 'C13', valor: 731071 },
-      { rango: 'C14 a C18', valor: 514698 }, { rango: 'C19 a C42', valor: 536346 },
-      { rango: 'C43 a C84', valor: 514698 },
+      { rango: 'C1', valor: 482675 }, { rango: 'C2 a C11', valor: 735935 },
+      { rango: 'C12', valor: 777074 }, { rango: 'C13', valor: 782262 },
+      { rango: 'C14 a C18', valor: 550739 }, { rango: 'C19 a C42', valor: 573903 },
+      { rango: 'C43 a C84', valor: 550739 },
     ],
     adjudicacion: 'Cuotas 4, 6 y 12 + 30% (AE)', diferimientos: 'C1-12: 10% (recupero C19-42)', subite: true
   },
   {
     id: 'titano-70-30', modelo: 'titano', nombre: 'TITANO FREEDOM MT', codigo: 'DT1',
-    plan: '70/30', condicion: 'B76', tipo: 'CON DIFERIMIENTOS', valorMovil: 60959276, precioLista: 60959276, suscripcion: 503404,
-    derechoAdjudicacion: 1106411,
+    plan: '70/30', condicion: 'B76', tipo: 'CON DIFERIMIENTOS', valorMovil: 65230769, precioLista: 65230769, suscripcion: 503404,
+    derechoAdjudicacion: 1183938,
     cuotas: [
-      { rango: 'C1', valor: 503404 }, { rango: 'C2 a C11', valor: 625239 },
-      { rango: 'C12', valor: 670349 }, { rango: 'C13 a C18', valor: 676038 },
-      { rango: 'C19', valor: 726838 }, { rango: 'C20 a C24', valor: 603903 },
-      { rango: 'C25 a C72', valor: 635653 }, { rango: 'C73 a C84', valor: 603903 },
+      { rango: 'C1', valor: 503404 }, { rango: 'C2 a C11', valor: 669051 },
+      { rango: 'C12', valor: 717321 }, { rango: 'C13 a C18', valor: 723410 },
+      { rango: 'C19', valor: 777769 }, { rango: 'C20 a C24', valor: 646219 },
+      { rango: 'C25 a C72', valor: 680194 }, { rango: 'C73 a C84', valor: 646219 },
     ],
-    selladoTDF: 833652, selladoCuotas: 'C2-C19', selladoPorCuota: 46314,
-    alicuota: 507994, gastosAdm: 50799, seguroVida: 45110, derSusc: 122935,
+    selladoTDF: 892062, selladoCuotas: 'C2-C19', selladoPorCuota: 49559,
+    alicuota: 543590, gastosAdm: 54359, seguroVida: 48271, derSusc: 131549,
     totalCliente: [
-      { rango: 'C1', valor: 503404 }, { rango: 'C2 a C11', valor: 671553 },
-      { rango: 'C12', valor: 716663 }, { rango: 'C13 a C18', valor: 722352 },
-      { rango: 'C19', valor: 773152 }, { rango: 'C20 a C24', valor: 603903 },
-      { rango: 'C25 a C72', valor: 635653 }, { rango: 'C73 a C84', valor: 603903 },
+      { rango: 'C1', valor: 503404 }, { rango: 'C2 a C11', valor: 718610 },
+      { rango: 'C12', valor: 766880 }, { rango: 'C13 a C18', valor: 772969 },
+      { rango: 'C19', valor: 827328 }, { rango: 'C20 a C24', valor: 646219 },
+      { rango: 'C25 a C72', valor: 680194 }, { rango: 'C73 a C84', valor: 646219 },
     ],
     adjudicacion: 'Cuotas 2, 4 y 6 + 20% (resto de AE se prorratea)', diferimientos: 'C1-12: 20% / C13-18: 10% (recupero C25-72)', subite: true
   },
@@ -399,15 +381,15 @@ const MODELOS_POR_FAMILIA = {
 
 // ========== PLANES SOBREPAUTA - NOVIEMBRE 2026 ==========
 const planesAbril = [
-  { id: "cronos9010", base: "Cronos", tipoPlan: "90/10", condicion: "B91", familia: "cronos", emoji: "📈", precio: 33413223, entregaMin: 6064500, da: 606450, gastos: 3980000, pctEntrega: 15, adjCuotas: [3,6,9,12], licitacionMin: 30, restriccion: "Solo familia Cronos.", descripcion: "Máxima financiación: solo 10% de anticipo." },
-  { id: "argo", base: "Argo", tipoPlan: "70/30", condicion: "B70", familia: "argo", emoji: "🚗", precio: 29760331, entregaMin: 10803000, da: 540150, gastos: 3220000, pctEntrega: 30, adjCuotas: [4,6,12], licitacionMin: 30, restriccion: "Familia Argo + cambio a Cronos disponible.", descripcion: "Hatch versátil: MT y CVT." },
-  { id: "pulse", base: "Pulse", tipoPlan: "70/30", condicion: "B70", familia: "pulse", emoji: "⛰️", precio: 37388430, entregaMin: 13572000, da: 678600, gastos: 3960000, pctEntrega: 30, adjCuotas: [4,6,12], licitacionMin: 30, restriccion: "Familia Pulse (incluye FIAT 600) + cambio a Cronos.", descripcion: "SUV compacto + acceso al FIAT 600." },
-  { id: "strada", base: "Strada", tipoPlan: "70/30", condicion: "B70", familia: "strada", emoji: "🛻", precio: 41248869, entregaMin: 13674000, da: 748667, gastos: 4435000, pctEntrega: 30, adjCuotas: [6,12], licitacionMin: 35, restriccion: "Familia Strada + cambio a Cronos disponible.", descripcion: "Pickup compacta. Cabina doble y simple." },
-  { id: "fiorino", base: "Fiorino", tipoPlan: "70/30", condicion: "B70", familia: "fiorino", emoji: "📦", precio: 32171946, entregaMin: 10665000, da: 583921, gastos: 3465000, pctEntrega: 30, adjCuotas: [4,6,12], licitacionMin: 30, restriccion: "Familia Fiorino + cambio a Cronos disponible.", descripcion: "Utilitario compacto. Ideal para negocios." },
-  { id: "toro", base: "Toro", tipoPlan: "70/30", condicion: "B71", familia: "toro", emoji: "💪", precio: 51954751, entregaMin: 17223000, da: 942979, gastos: 5590000, pctEntrega: 30, adjCuotas: [4,6,12], licitacionMin: 30, restriccion: "Familia Toro + cambio a Cronos disponible.", descripcion: "Pickup mediana. Potencia y tecnología." },
-  { id: "fastback", base: "Fastback", tipoPlan: "70/30", condicion: "B71", familia: "fastback", emoji: "🏎️", precio: 46181818, entregaMin: 16764000, da: 838200, gastos: 4890000, pctEntrega: 30, adjCuotas: [4,6,12], licitacionMin: 30, restriccion: "Familia Fastback (incluye FIAT 600) + cambio a Cronos.", descripcion: "SUV coupé. Turbo 270 CV." },
-  { id: "titano", base: "Titano", tipoPlan: "70/30", condicion: "B76", familia: "titano", emoji: "🏔️", precio: 60959276, entregaMin: 13472000, da: 1106411, gastos: 6890000, pctEntrega: 20, adjCuotas: [2,4,6], licitacionMin: 40, restriccion: "Familia Titano + cambio a Cronos disponible.", descripcion: "La pickup grande de FIAT." },
-  { id: "mobi", base: "Mobi", tipoPlan: "80/20", condicion: "M80", familia: "mobi", emoji: "🏙️", precio: 25157025, entregaMin: 6088000, da: 456600, gastos: 2925000, pctEntrega: 20, adjCuotas: [4,6], licitacionMin: 30, restriccion: "Familia Mobi + cambio a Cronos disponible.", descripcion: "El 0km más accesible." },
+  { id: "cronos9010", base: "Cronos", tipoPlan: "90/10", condicion: "B91", familia: "cronos", emoji: "📈", precio: 35719008, entregaMin: 6483000, da: 648300, gastos: 3980000, pctEntrega: 15, adjCuotas: [3,6,9,12], licitacionMin: 30, restriccion: "Solo familia Cronos.", descripcion: "Máxima financiación: solo 10% de anticipo." },
+  { id: "argo", base: "Argo", tipoPlan: "70/30", condicion: "B70", familia: "argo", emoji: "🚗", precio: 31876033, entregaMin: 11571000, da: 578550, gastos: 3220000, pctEntrega: 30, adjCuotas: [4,6,12], licitacionMin: 30, restriccion: "Familia Argo + cambio a Cronos disponible.", descripcion: "Hatch versátil: MT y CVT." },
+  { id: "pulse", base: "Pulse", tipoPlan: "70/30", condicion: "B70", familia: "pulse", emoji: "⛰️", precio: null, entregaMin: null, da: null, gastos: null, pctEntrega: 30, adjCuotas: [4,6,12], licitacionMin: 30, restriccion: "Familia Pulse (incluye FIAT 600) + cambio a Cronos.", descripcion: "SUV compacto + acceso al FIAT 600." },
+  { id: "strada", base: "Strada", tipoPlan: "70/30", condicion: "B70", familia: "strada", emoji: "🛻", precio: 44180995, entregaMin: 14646000, da: 801885, gastos: 4435000, pctEntrega: 30, adjCuotas: [6,12], licitacionMin: 35, restriccion: "Familia Strada + cambio a Cronos disponible.", descripcion: "Pickup compacta. Cabina doble y simple." },
+  { id: "fiorino", base: "Fiorino", tipoPlan: "70/30", condicion: "B70", familia: "fiorino", emoji: "📦", precio: 34425339, entregaMin: 11412000, da: 624820, gastos: 3465000, pctEntrega: 30, adjCuotas: [4,6,12], licitacionMin: 30, restriccion: "Familia Fiorino + cambio a Cronos disponible.", descripcion: "Utilitario compacto. Ideal para negocios." },
+  { id: "toro", base: "Toro", tipoPlan: "70/30", condicion: "B71", familia: "toro", emoji: "💪", precio: 55592760, entregaMin: 18429000, da: 1009009, gastos: 5590000, pctEntrega: 30, adjCuotas: [4,6,12], licitacionMin: 30, restriccion: "Familia Toro + cambio a Cronos disponible.", descripcion: "Pickup mediana. Potencia y tecnología." },
+  { id: "fastback", base: "Fastback", tipoPlan: "70/30", condicion: "B71", familia: "fastback", emoji: "🏎️", precio: 49462810, entregaMin: 17955000, da: 897750, gastos: 4890000, pctEntrega: 30, adjCuotas: [4,6,12], licitacionMin: 30, restriccion: "Familia Fastback (incluye FIAT 600) + cambio a Cronos.", descripcion: "SUV coupé. Turbo 270 CV." },
+  { id: "titano", base: "Titano", tipoPlan: "70/30", condicion: "B76", familia: "titano", emoji: "🏔️", precio: 65230769, entregaMin: 14416000, da: 1183938, gastos: 6890000, pctEntrega: 20, adjCuotas: [2,4,6], licitacionMin: 40, restriccion: "Familia Titano + cambio a Cronos disponible.", descripcion: "La pickup grande de FIAT." },
+  { id: "mobi", base: "Mobi", tipoPlan: "80/20", condicion: "M80", familia: "mobi", emoji: "🏙️", precio: 26066116, entregaMin: 6308000, da: 473100, gastos: 2925000, pctEntrega: 20, adjCuotas: [4,6], licitacionMin: 30, restriccion: "Familia Mobi + cambio a Cronos disponible.", descripcion: "El 0km más accesible." },
 ];
 
 // ========== DOCUMENTACIÓN REQUERIDA PLAN ==========
@@ -773,7 +755,7 @@ export default function FiatApp({ onCambiarMarca }) {
               { id: 'ofertas', eyebrow: 'Oferta del Mes · Entrega inmediata', title: `${totalStock} unidades en oferta`, text: 'Unidades 0KM en stock en Tierra del Fuego, hasta agotar existencias.',
                 image: { modelo: stockOportunidad[0]?.modelo, nombre: stockOportunidad[0]?.nombre },
                 cta: { label: 'Ver las ofertas', arrow: true, onClick: () => setSeccion('oportunidades') } },
-              { id: 'plan', eyebrow: 'FIAT Plan de Ahorro · Noviembre 2026', title: 'Tu FIAT 0KM en 84 cuotas', text: `Cuotas desde ${formatPrecio(cuotaDesde)} por mes (s/IVA). Simulá y consultá por WhatsApp.`,
+              { id: 'plan', eyebrow: 'FIAT Plan de Ahorro · Diciembre 2026', title: 'Tu FIAT 0KM en 84 cuotas', text: `Cuotas desde ${formatPrecio(cuotaDesde)} por mes (s/IVA). Simulá y consultá por WhatsApp.`,
                 image: { modelo: 'cronos', nombre: 'Cronos' },
                 cta: { label: 'Simular cuotas', arrow: true, onClick: () => setSeccion('simulador') } },
             ]} />
@@ -921,7 +903,7 @@ export default function FiatApp({ onCambiarMarca }) {
             {planStep === 0 && (
               <div className="bg-amber-500/10 border border-amber-500/30 rounded-lg p-2 mb-3">
                 <p className="text-[10px] text-amber-200 leading-tight">
-                  <AlertTriangle className="inline h-3.5 w-3.5 mr-1 align-[-0.15em]" />Valores Comercial FIAT Plan noviembre 2026. Sujetos a actualización mensual por FCA Compañía Financiera S.A.{' '}
+                  <AlertTriangle className="inline h-3.5 w-3.5 mr-1 align-[-0.15em]" />Valores Comercial FIAT Plan diciembre 2026. Sujetos a actualización mensual por FCA Compañía Financiera S.A.{' '}
                   <button onClick={() => setSeccion('legal')} className="underline font-bold">Ver términos</button>
                 </p>
               </div>
@@ -953,7 +935,7 @@ export default function FiatApp({ onCambiarMarca }) {
                     <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/20 ring-1 ring-inset ring-white/30"><ClipboardList className="h-6 w-6" /></span>
                     <div>
                       <h2 className="font-display text-3xl font-extrabold uppercase leading-none tracking-tight">FIAT Plan de Ahorro</h2>
-                      <p className="mt-1 text-sm opacity-90">Sobrepauta Noviembre 2026 · 84 cuotas</p>
+                      <p className="mt-1 text-sm opacity-90">Sobrepauta Diciembre 2026 · 84 cuotas</p>
                     </div>
                   </div>
                 </div>
@@ -1028,7 +1010,7 @@ export default function FiatApp({ onCambiarMarca }) {
             {planStep === 2 && (
               <div className="space-y-3">
                 <h2 className="text-lg font-bold">Elegí tu Plan</h2>
-                <p className="text-white/60 text-xs mb-2">Precios sobrepauta Noviembre 2026</p>
+                <p className="text-white/60 text-xs mb-2">Precios sobrepauta Diciembre 2026</p>
                 {/* Filtro por familia */}
                 <div className="flex gap-2 overflow-x-auto pb-2 -mx-3 px-3">
                   {['Todos','Cronos','Argo','Pulse','Strada','Toro','Fastback','Titano','Mobi','Fiorino'].map(f => (
@@ -1190,7 +1172,7 @@ export default function FiatApp({ onCambiarMarca }) {
                 {!planDetalleSelec ? (
                   <>
                     <h2 className="text-lg font-bold flex items-center gap-2.5"><span className="icon-chip"><BarChart3 className="h-4 w-4" /></span>Simulador de Cuotas</h2>
-                    <p className="text-white/60 text-xs mb-2">FIAT Plan — Vigencia Noviembre 2026 · Valores s/IVA (TDF)</p>
+                    <p className="text-white/60 text-xs mb-2">FIAT Plan — Vigencia Diciembre 2026 · Valores s/IVA (TDF)</p>
                     <p className="text-sm text-white/70 mb-2">Seleccioná un plan para ver el detalle completo:</p>
                     {planesDetalle.map(plan => (
                       <div key={plan.id} onClick={() => setPlanDetalleSelec(plan)} className="group bg-white/[0.06] rounded-2xl overflow-hidden border border-white/10 shadow-lg shadow-black/20 transition-all duration-200 hover:border-white/20 hover:-translate-y-0.5 active:scale-[0.98] cursor-pointer">
